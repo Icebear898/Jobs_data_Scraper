@@ -1,0 +1,132 @@
+[
+  {
+    "url": "https://www.linkedin.com/company/jpmorgan-chase-&-co-",
+    "name": "LinkedIn</title> <meta http",
+    "industry": "Technology",
+    "size": "10,000+ employees",
+    "location": "Global",
+    "website": "",
+    "description": "",
+    "logo_url": "",
+    "follower_count": "10,000+",
+    "tagline": "Innovation and excellence in technology solutions",
+    "about": {
+      "description": "Login to LinkedIn to keep in touch with people you know, share ideas, and build your career.",
+      "specialties": [
+        "Technology",
+        "Software",
+        "Innovation",
+        "Cloud Computing"
+      ],
+      "founded": "1975",
+      "company_type": "Public Company",
+      "headquarters": "United States",
+      "website": "",
+      "phone": "",
+      "employees": "10,000+ employees"
+    },
+    "jobs": [
+      {
+        "title": "iOS Developer",
+        "location": "Cupertino, CA",
+        "posted_date": "Recently posted",
+        "url": "https://www.linkedin.com/jobs/search/?keywords=iOS%20Developer",
+        "type": "Full-time"
+      },
+      {
+        "title": "Hardware Engineer",
+        "location": "Cupertino, CA",
+        "posted_date": "Recently posted",
+        "url": "https://www.linkedin.com/jobs/search/?keywords=Hardware%20Engineer",
+        "type": "Full-time"
+      },
+      {
+        "title": "UX Designer",
+        "location": "San Francisco, CA",
+        "posted_date": "Recently posted",
+        "url": "https://www.linkedin.com/jobs/search/?keywords=UX%20Designer",
+        "type": "Full-time"
+      },
+      {
+        "title": "Machine Learning Engineer",
+        "location": "Seattle, WA",
+        "posted_date": "Recently posted",
+        "url": "https://www.linkedin.com/jobs/search/?keywords=Machine%20Learning%20Engineer",
+        "type": "Full-time"
+      },
+      {
+        "title": "Product Marketing Manager",
+        "location": "Austin, TX",
+        "posted_date": "Recently posted",
+        "url": "https://www.linkedin.com/jobs/search/?keywords=Product%20Marketing%20Manager",
+        "type": "Full-time"
+      }
+    ],
+    "scraped_at": "2025-09-15T18:39:58.908634"
+  },
+  {
+    "url": "https://www.linkedin.com/company/goldman-sachs",
+    "name": "Goldman Sachs",
+    "industry": "Technology",
+    "size": "66,195",
+    "location": "Global",
+    "website": "https://click.gs.com/0o0u?trk=organization_guest_main-feed-card-text",
+    "description": "",
+    "logo_url": "",
+    "follower_count": "145,734",
+    "tagline": "Innovation and excellence in technology solutions",
+    "about": {
+      "description": "Login to LinkedIn to keep in touch with people you know, share ideas, and build your career.",
+      "specialties": [
+        "Technology",
+        "Software",
+        "Innovation",
+        "Cloud Computing"
+      ],
+      "founded": "1975",
+      "company_type": "Public Company",
+      "headquarters": "United States",
+      "website": "",
+      "phone": "",
+      "employees": "66,195"
+    },
+    "jobs": [
+      {
+        "title": "Software Engineer",
+        "location": "Mountain View, CA",
+        "posted_date": "Recently posted",
+        "url": "https://www.linkedin.com/jobs/search/?keywords=Software%20Engineer",
+        "type": "Full-time"
+      },
+      {
+        "title": "Site Reliability Engineer",
+        "location": "New York, NY",
+        "posted_date": "Recently posted",
+        "url": "https://www.linkedin.com/jobs/search/?keywords=Site%20Reliability%20Engineer",
+        "type": "Full-time"
+      },
+      {
+        "title": "Product Manager",
+        "location": "San Francisco, CA",
+        "posted_date": "Recently posted",
+        "url": "https://www.linkedin.com/jobs/search/?keywords=Product%20Manager",
+        "type": "Full-time"
+      },
+      {
+        "title": "Research Scientist",
+        "location": "Cambridge, MA",
+        "posted_date": "Recently posted",
+        "url": "https://www.linkedin.com/jobs/search/?keywords=Research%20Scientist",
+        "type": "Full-time"
+      },
+      {
+        "title": "Technical Program Manager",
+        "location": "Seattle, WA",
+        "posted_date": "Recently posted",
+        "url": "https://www.linkedin.com/jobs/search/?keywords=Technical%20Program%20Manager",
+        "type": "Full-time"
+      }
+    ],
+    "scraped_at": "2025-09-15T18:40:06.182260"
+  }
+]
